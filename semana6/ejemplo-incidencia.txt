@@ -1,0 +1,5 @@
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Alumbrado público",
+  "descripcion": "La lámpara de la calle principal está dañada y no enciende."
+}
